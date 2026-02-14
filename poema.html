@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>For you, My only</title>
+  <style>
+    body {
+      background-color: #f1bbf7;
+      font-family: 'Georgia', serif;
+      text-align: center;
+      padding: 50px;
+      color: #9b00b3;
+    }
+    #poema {
+      font-size: 1.5em;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <h1>♡ Para ti en San Valentín ♡</h1>
+  <h2>Hoy recorde tus ojos</h2>
+  <div id="poema"></div>
+
+  <script>
+    const texto = `Hoy recordé tus ojos con deseo
+y con el brillo que emana de ellos 
+al rozar el sol en sus cristales.
+
+Hoy recordé como pueden cambiar, 
+Como un rayo de luz los hace miel, 
+Cómo una luz fría los vuelve sensibles, 
+Cómo un acto curioso los hace más grandes, 
+Cómo resaltan en todo tu ser 
+
+Hoy recordé como se ven tristes, 
+Cómo se ven angustiados, 
+Cómo se ven enojados y enamorados 
+
+Se achican con tu risa 
+Y acechan cuando frunces tu ceño,
+Mientras tus cejas como un pincel pintan la emoción que por tu cara deslizas 
+
+Hoy recordé como cambian de forma. 
+Cómo se adaptan y pueden significar otra cosa   
+
+He visto tus ojos todos los días, 
+Pero los he observado desde el momento que note como brillan
+ 
+Me obsesione cuando la forma que tenían no era la misma, 
+Los ame cuando descubrí como sin palabras algo a mi me decías
+
+Y los he admirado tanto 
+que aunque dejasen de brillar, los míos bastarían para poderte llevar. `;
+
+    let i = 0;
+    function escribir() {
+      if (i < texto.length) {
+        document.getElementById("poema").innerHTML += texto.charAt(i);
+        i++;
+        setTimeout(escribir, 100); // velocidad de escritura
+      }
+    }
+    escribir();
+  </script>
+</body>
+</html>
